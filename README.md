@@ -63,3 +63,5 @@ Local rule points are capped at 100. A confirmed match from an enabled live inte
 ## Data and privacy
 
 Analysis history is stored locally in `data/analysis_history.db` by default. Change `DATABASE_PATH` to select another location. No content is sent externally unless the analyst consents on the analysis form. URLhaus receives the hostname; VirusTotal receives the domain or literal IP; PhishTank receives the full URL; AbuseIPDB is queried only for a literal IP. The app does not resolve a hostname to obtain an IP.
+# phishing-social-engineering-intelligence-agent
+An explainable, local-first cybersecurity dashboard for analyzing suspicious emails, messages, and URLs. Scores risk, highlights indicators, and optionally checks threat-intelligence APIs—with explicit sharing consent and no link opening or DNS resolution. Built with Python, Streamlit, and Pydantic.
